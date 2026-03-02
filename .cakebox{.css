@@ -1,0 +1,19 @@
+.cakebox{
+position:relative;
+display:inline-block;
+}
+
+.cake{
+width:320px;
+border-radius:20px;
+}
+
+.cakephoto{
+position:absolute;
+top:70px;
+left:50%;
+transform:translateX(-50%);
+width:120px;
+border-radius:10px;
+border:3px solid white;
+}
